@@ -31,18 +31,18 @@ export default function Header() {
             <Image
               src="/logo/buildforge-icon-dark.png"
               alt="BuildForge"
-              width={216}
-              height={220}
+              width={392}
+              height={400}
               priority
-              className="bf-logo-dark-asset h-8 w-auto"
+              className="bf-logo-dark-asset h-7 w-auto max-h-8 object-contain"
             />
             <Image
               src="/logo/buildforge-icon-light.png"
               alt="BuildForge"
-              width={194}
-              height={195}
+              width={392}
+              height={400}
               priority
-              className="bf-logo-light-asset h-8 w-auto"
+              className="bf-logo-light-asset h-7 w-auto max-h-8 object-contain"
             />
           </span>
           {/* Full lockup once the header has room, from md up */}
@@ -50,18 +50,18 @@ export default function Header() {
             <Image
               src="/logo/buildforge-logo-dark.png"
               alt="BuildForge"
-              width={894}
-              height={215}
+              width={392}
+              height={400}
               priority
-              className="bf-logo-dark-asset h-8 w-auto"
+              className="bf-logo-dark-asset h-9 lg:h-10 w-auto max-h-10 object-contain"
             />
             <Image
               src="/logo/buildforge-logo-light.png"
               alt="BuildForge"
-              width={881}
-              height={164}
+              width={392}
+              height={400}
               priority
-              className="bf-logo-light-asset h-8 w-auto"
+              className="bf-logo-light-asset h-9 lg:h-10 w-auto max-h-10 object-contain"
             />
           </span>
         </Link>
