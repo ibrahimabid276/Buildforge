@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+:root {
+  --bf-bg: #0a0e14;
+  --bf-surface: #10141c;
+  --bf-surface-2: #151b25;
+  --bf-border: #212836;
+  --bf-border-soft: #1a2029;
+  --bf-text: #e7ebf2;
+  --bf-muted: #8a93a6;
+  --bf-muted-2: #5c6577;
+  --bf-teal: #52e0c4;
+  --bf-teal-dim: #2c6e63;
+  --bf-violet: #a78bfa;
+  --bf-amber: #f5b556;
+  --bf-red: #f0796f;
+  --bf-green: #5cd68a;
+}
+
+[data-theme="light"] {
+  --bf-bg: #f6f7f9;
+  --bf-surface: #ffffff;
+  --bf-surface-2: #f0f2f5;
+  --bf-border: #e0e3e9;
+  --bf-border-soft: #e9ebef;
+  --bf-text: #12161f;
+  --bf-muted: #565f72;
+  --bf-muted-2: #7c8598;
+  --bf-teal: #0d9488;
+  --bf-teal-dim: #99f0e2;
+  --bf-violet: #7c3aed;
+  --bf-amber: #b45309;
+  --bf-red: #dc2626;
+  --bf-green: #16a34a;
+}
+
+* { border-color: var(--bf-border); }
+
+html { background: var(--bf-bg); }
+
+body {
+  background: var(--bf-bg);
+  color: var(--bf-text);
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-display { font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif; }
+.font-mono-bf { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+
+.bf-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(82,224,196,0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(82,224,196,0.045) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+::selection { background: var(--bf-teal); color: #06110e; }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--bf-bg); }
+::-webkit-scrollbar-thumb { background: var(--bf-border); border-radius: 8px; }
+
+:focus-visible {
+  outline: 2px solid var(--bf-teal);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
