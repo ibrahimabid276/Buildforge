@@ -1,0 +1,130 @@
+import { GPU } from "@/types";
+
+const LAST_UPDATED = "2026-06-01";
+const specSource = { source: "Manufacturer specifications (NVIDIA/AMD/Intel)", lastUpdated: LAST_UPDATED, status: "verified" as const };
+const priceSource = { source: "Baseline MSRP reference", lastUpdated: LAST_UPDATED, status: "estimated" as const };
+
+export const gpus: GPU[] = [
+  {
+    id: "intel-arc-a750",
+    type: "gpu", name: "Intel Arc A750", brand: "Intel", model: "A750",
+    price: 200, currency: "USD", vramGB: 8, tdpWatts: 225, lengthMM: 267,
+    recommendedPsuWatts: 550, requiredPcieConnectors: ["8-pin"],
+    performanceScore: 42, rtScore: 38, valueScore: 78, releaseDate: "2022-10-12",
+    priceSource, specSource,
+  },
+  {
+    id: "amd-rx-6600",
+    type: "gpu", name: "AMD Radeon RX 6600", brand: "AMD", model: "RX 6600",
+    price: 190, currency: "USD", vramGB: 8, tdpWatts: 132, lengthMM: 190,
+    recommendedPsuWatts: 500, requiredPcieConnectors: ["8-pin"],
+    performanceScore: 40, rtScore: 25, valueScore: 82, releaseDate: "2021-10-13",
+    priceSource, specSource,
+  },
+  {
+    id: "nvidia-rtx-4060",
+    type: "gpu", name: "NVIDIA GeForce RTX 4060", brand: "NVIDIA", model: "RTX 4060",
+    price: 300, currency: "USD", vramGB: 8, tdpWatts: 115, lengthMM: 245,
+    recommendedPsuWatts: 550, requiredPcieConnectors: ["8-pin"],
+    performanceScore: 48, rtScore: 55, valueScore: 79, releaseDate: "2023-06-29",
+    priceSource, specSource,
+  },
+  {
+    id: "amd-rx-7600",
+    type: "gpu", name: "AMD Radeon RX 7600", brand: "AMD", model: "RX 7600",
+    price: 270, currency: "USD", vramGB: 8, tdpWatts: 165, lengthMM: 233,
+    recommendedPsuWatts: 550, requiredPcieConnectors: ["8-pin"],
+    performanceScore: 46, rtScore: 40, valueScore: 78, releaseDate: "2023-05-25",
+    priceSource, specSource,
+  },
+  {
+    id: "nvidia-rtx-4060-ti-16gb",
+    type: "gpu", name: "NVIDIA GeForce RTX 4060 Ti 16GB", brand: "NVIDIA", model: "RTX 4060 Ti 16GB",
+    price: 450, currency: "USD", vramGB: 16, tdpWatts: 165, lengthMM: 245,
+    recommendedPsuWatts: 550, requiredPcieConnectors: ["8-pin"],
+    performanceScore: 55, rtScore: 60, valueScore: 68, releaseDate: "2023-07-18",
+    priceSource, specSource,
+  },
+  {
+    id: "amd-rx-7700-xt",
+    type: "gpu", name: "AMD Radeon RX 7700 XT", brand: "AMD", model: "RX 7700 XT",
+    price: 420, currency: "USD", vramGB: 12, tdpWatts: 245, lengthMM: 267,
+    recommendedPsuWatts: 650, requiredPcieConnectors: ["8-pin", "8-pin"],
+    performanceScore: 62, rtScore: 48, valueScore: 74, releaseDate: "2023-09-06",
+    priceSource, specSource,
+  },
+  {
+    id: "nvidia-rtx-4070",
+    type: "gpu", name: "NVIDIA GeForce RTX 4070", brand: "NVIDIA", model: "RTX 4070",
+    price: 550, currency: "USD", vramGB: 12, tdpWatts: 200, lengthMM: 244,
+    recommendedPsuWatts: 650, requiredPcieConnectors: ["8-pin"],
+    performanceScore: 66, rtScore: 70, valueScore: 70, releaseDate: "2023-04-13",
+    priceSource, specSource,
+  },
+  {
+    id: "amd-rx-7800-xt",
+    type: "gpu", name: "AMD Radeon RX 7800 XT", brand: "AMD", model: "RX 7800 XT",
+    price: 500, currency: "USD", vramGB: 16, tdpWatts: 263, lengthMM: 267,
+    recommendedPsuWatts: 700, requiredPcieConnectors: ["8-pin", "8-pin"],
+    performanceScore: 68, rtScore: 52, valueScore: 76, releaseDate: "2023-09-06",
+    priceSource, specSource,
+  },
+  {
+    id: "nvidia-rtx-4070-super",
+    type: "gpu", name: "NVIDIA GeForce RTX 4070 Super", brand: "NVIDIA", model: "RTX 4070 Super",
+    price: 600, currency: "USD", vramGB: 12, tdpWatts: 220, lengthMM: 244,
+    recommendedPsuWatts: 650, requiredPcieConnectors: ["16-pin"],
+    performanceScore: 74, rtScore: 76, valueScore: 72, releaseDate: "2024-01-17",
+    priceSource, specSource,
+  },
+  {
+    id: "nvidia-rtx-4070-ti-super",
+    type: "gpu", name: "NVIDIA GeForce RTX 4070 Ti Super", brand: "NVIDIA", model: "RTX 4070 Ti Super",
+    price: 800, currency: "USD", vramGB: 16, tdpWatts: 285, lengthMM: 267,
+    recommendedPsuWatts: 750, requiredPcieConnectors: ["16-pin"],
+    performanceScore: 82, rtScore: 82, valueScore: 65, releaseDate: "2024-01-24",
+    priceSource, specSource,
+  },
+  {
+    id: "amd-rx-7900-xtx",
+    type: "gpu", name: "AMD Radeon RX 7900 XTX", brand: "AMD", model: "RX 7900 XTX",
+    price: 950, currency: "USD", vramGB: 24, tdpWatts: 355, lengthMM: 287,
+    recommendedPsuWatts: 800, requiredPcieConnectors: ["8-pin", "8-pin"],
+    performanceScore: 86, rtScore: 68, valueScore: 66, releaseDate: "2022-12-13",
+    priceSource, specSource,
+  },
+  {
+    id: "nvidia-rtx-4080-super",
+    type: "gpu", name: "NVIDIA GeForce RTX 4080 Super", brand: "NVIDIA", model: "RTX 4080 Super",
+    price: 1000, currency: "USD", vramGB: 16, tdpWatts: 320, lengthMM: 304,
+    recommendedPsuWatts: 850, requiredPcieConnectors: ["16-pin"],
+    performanceScore: 90, rtScore: 90, valueScore: 58, releaseDate: "2024-01-31",
+    priceSource, specSource,
+  },
+  {
+    id: "nvidia-rtx-5080",
+    type: "gpu", name: "NVIDIA GeForce RTX 5080", brand: "NVIDIA", model: "RTX 5080",
+    price: 1000, currency: "USD", vramGB: 16, tdpWatts: 360, lengthMM: 304,
+    recommendedPsuWatts: 850, requiredPcieConnectors: ["16-pin"],
+    performanceScore: 93, rtScore: 93, valueScore: 55, releaseDate: "2025-01-30",
+    priceSource, specSource,
+  },
+  {
+    id: "nvidia-rtx-4090",
+    type: "gpu", name: "NVIDIA GeForce RTX 4090", brand: "NVIDIA", model: "RTX 4090",
+    price: 1600, currency: "USD", vramGB: 24, tdpWatts: 450, lengthMM: 304,
+    recommendedPsuWatts: 1000, requiredPcieConnectors: ["16-pin"],
+    performanceScore: 98, rtScore: 95, valueScore: 45, releaseDate: "2022-10-12",
+    priceSource, specSource,
+  },
+  {
+    id: "nvidia-rtx-5090",
+    type: "gpu", name: "NVIDIA GeForce RTX 5090", brand: "NVIDIA", model: "RTX 5090",
+    price: 2000, currency: "USD", vramGB: 32, tdpWatts: 575, lengthMM: 304,
+    recommendedPsuWatts: 1000, requiredPcieConnectors: ["16-pin"],
+    performanceScore: 100, rtScore: 100, valueScore: 40, releaseDate: "2025-01-30",
+    priceSource, specSource,
+  },
+];
+
+export const gpuById = (id: string) => gpus.find((g) => g.id === id);

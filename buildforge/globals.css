@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+:root {
+  --bf-bg: #05070d;
+  --bf-surface: #0a0f1a;
+  --bf-surface-2: #0e1524;
+  --bf-border: #1c2740;
+  --bf-border-soft: #141d30;
+  --bf-text: #eaf0fb;
+  --bf-muted: #8b98b8;
+  --bf-muted-2: #5b6785;
+  --bf-teal: #3b9dff;
+  --bf-teal-dim: #17335c;
+  --bf-violet: #4fd8ff;
+  --bf-amber: #e0a94f;
+  --bf-red: #ea6262;
+  --bf-green: #4bcf8e;
+}
+
+[data-theme="light"] {
+  --bf-bg: #f4f7fc;
+  --bf-surface: #ffffff;
+  --bf-surface-2: #eef2f9;
+  --bf-border: #d8e0ef;
+  --bf-border-soft: #e4e9f3;
+  --bf-text: #0b1220;
+  --bf-muted: #4c5773;
+  --bf-muted-2: #6b7794;
+  --bf-teal: #1d6fe0;
+  --bf-teal-dim: #cfe2ff;
+  --bf-violet: #0891b2;
+  --bf-amber: #a8681a;
+  --bf-red: #c02f2f;
+  --bf-green: #148a52;
+}
+
+* { border-color: var(--bf-border); }
+
+html { background: var(--bf-bg); }
+
+body {
+  background: var(--bf-bg);
+  color: var(--bf-text);
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-display { font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif; }
+.font-mono-bf { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+
+.bf-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(59,157,255,0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(59,157,255,0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+/* Soft ambient blue glow for hero/section backgrounds. Purely decorative;
+   apply as a background layer, doesn't affect layout or content. */
+.bf-hero-glow {
+  background:
+    radial-gradient(ellipse 60% 50% at 50% 0%, rgba(59,157,255,0.16), transparent 70%),
+    radial-gradient(ellipse 40% 40% at 85% 20%, rgba(79,216,255,0.10), transparent 70%);
+}
+[data-theme="light"] .bf-hero-glow {
+  background:
+    radial-gradient(ellipse 60% 50% at 50% 0%, rgba(29,111,224,0.08), transparent 70%),
+    radial-gradient(ellipse 40% 40% at 85% 20%, rgba(8,145,178,0.06), transparent 70%);
+}
+
+/* Brand logo: swap dark/light variants based on the active theme.
+   Defaults to the dark-mode asset (matches the dark :root default above);
+   [data-theme="light"] swaps to the light-mode asset, same pattern used
+   for color tokens elsewhere in this file. */
+.bf-logo-dark-asset { display: block; }
+.bf-logo-light-asset { display: none; }
+[data-theme="light"] .bf-logo-dark-asset { display: none; }
+[data-theme="light"] .bf-logo-light-asset { display: block; }
+
+::selection { background: var(--bf-teal); color: #051022; }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--bf-bg); }
+::-webkit-scrollbar-thumb { background: var(--bf-border); border-radius: 8px; }
+
+:focus-visible {
+  outline: 2px solid var(--bf-teal);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
