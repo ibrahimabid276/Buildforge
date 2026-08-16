@@ -1,13 +1,27 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Footer() {
   return (
     <footer className="border-t border-[var(--bf-border)] mt-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 py-12 grid grid-cols-2 md:grid-cols-5 gap-8">
         <div className="col-span-2">
-          <div className="flex items-center gap-2 mb-3">
-            <span className="w-7 h-7 rounded-md bg-[var(--bf-teal)] text-[#06110e] font-display font-bold flex items-center justify-center text-xs">BF</span>
-            <span className="font-display font-semibold">BuildForge</span>
+          <div className="flex items-center mb-3">
+            <Image
+              src="/logo/buildforge-icon-dark.png"
+              alt="BuildForge"
+              width={216}
+              height={220}
+              className="bf-logo-dark-asset h-7 w-auto"
+            />
+            <Image
+              src="/logo/buildforge-icon-light.png"
+              alt="BuildForge"
+              width={194}
+              height={195}
+              className="bf-logo-light-asset h-7 w-auto"
+            />
+            <span className="font-display font-semibold ml-2">BuildForge</span>
           </div>
           <p className="text-sm text-[var(--bf-muted)] max-w-xs">Build smarter. Game better. Compatibility-checked PC builds, gaming performance estimates, and hardware comparisons — grounded in real data.</p>
         </div>

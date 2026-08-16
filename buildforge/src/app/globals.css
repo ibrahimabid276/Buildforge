@@ -55,6 +55,15 @@ body {
   background-size: 44px 44px;
 }
 
+/* Brand logo: swap dark/light variants based on the active theme.
+   Defaults to the dark-mode asset (matches the dark :root default above);
+   [data-theme="light"] swaps to the light-mode asset, same pattern used
+   for color tokens elsewhere in this file. */
+.bf-logo-dark-asset { display: block; }
+.bf-logo-light-asset { display: none; }
+[data-theme="light"] .bf-logo-dark-asset { display: none; }
+[data-theme="light"] .bf-logo-light-asset { display: block; }
+
 ::selection { background: var(--bf-teal); color: #06110e; }
 
 ::-webkit-scrollbar { width: 10px; height: 10px; }

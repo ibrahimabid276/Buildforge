@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState } from "react";
 import ThemeToggle from "./ThemeToggle";
 
@@ -19,11 +20,50 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-[var(--bf-border)] bg-[var(--bf-bg)]/85 backdrop-blur-md">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 h-16 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-2 group" onClick={() => setOpen(false)}>
-          <span className="w-8 h-8 rounded-md bg-[var(--bf-teal)] text-[#06110e] font-display font-bold flex items-center justify-center text-sm">
-            BF
+        <Link
+          href="/"
+          className="flex items-center shrink-0"
+          onClick={() => setOpen(false)}
+          aria-label="BuildForge home"
+        >
+          {/* Compact icon-only mark below md, where the collapsed nav lives */}
+          <span className="md:hidden inline-flex items-center">
+            <Image
+              src="/logo/buildforge-icon-dark.png"
+              alt="BuildForge"
+              width={216}
+              height={220}
+              priority
+              className="bf-logo-dark-asset h-8 w-auto"
+            />
+            <Image
+              src="/logo/buildforge-icon-light.png"
+              alt="BuildForge"
+              width={194}
+              height={195}
+              priority
+              className="bf-logo-light-asset h-8 w-auto"
+            />
           </span>
-          <span className="font-display font-semibold text-lg tracking-tight">BuildForge</span>
+          {/* Full lockup once the header has room, from md up */}
+          <span className="hidden md:inline-flex items-center">
+            <Image
+              src="/logo/buildforge-logo-dark.png"
+              alt="BuildForge"
+              width={894}
+              height={215}
+              priority
+              className="bf-logo-dark-asset h-8 w-auto"
+            />
+            <Image
+              src="/logo/buildforge-logo-light.png"
+              alt="BuildForge"
+              width={881}
+              height={164}
+              priority
+              className="bf-logo-light-asset h-8 w-auto"
+            />
+          </span>
         </Link>
 
         <nav className="hidden md:flex items-center gap-1" aria-label="Primary">
