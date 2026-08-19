@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import SiteBackground from "@/components/effects/SiteBackground";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -31,12 +32,13 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className="h-full antialiased">
-      <body className="min-h-full flex flex-col bf-grid-bg">
+      <body className="min-h-full flex flex-col">
         <script
           dangerouslySetInnerHTML={{
             __html: "try{var t=localStorage.getItem('buildforge:theme')||'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){}",
           }}
         />
+        <SiteBackground />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
